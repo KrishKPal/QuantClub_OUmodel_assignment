@@ -1,5 +1,3 @@
-# Quant Club Convenor Assignment 2026-27
-
 ## Statistical Modelling — OU Process on India VIX
 Fits an Ornstein-Uhlenbeck mean-reversion model to India VIX (2023–2025).
 
